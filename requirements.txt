@@ -1,0 +1,39 @@
+# ── данные ──────────────────────────────────────────────
+pandas
+numpy
+kaggle
+
+# ── визуализация ─────────────────────────────────────────
+matplotlib
+seaborn
+plotly
+
+# ── ML бейзлайн ──────────────────────────────────────────
+scikit-learn
+xgboost
+statsmodels
+prophet
+
+# ── deep learning / TFT ──────────────────────────────────
+# torch ставить отдельно:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+lightning
+pytorch-forecasting
+
+# ── объяснимость ─────────────────────────────────────────
+shap
+
+# ── API ──────────────────────────────────────────────────
+fastapi
+uvicorn
+pydantic
+
+# ── трекинг экспериментов ────────────────────────────────
+mlflow
+
+
+# ── утилиты ──────────────────────────────────────────────
+python-dotenv
+jupyter
+ipykernel
+kaggle

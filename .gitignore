@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.ckpt
+*.pt
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data (тяжёлые файлы — опционально)
+data/raw/*.csv
+data/processed/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
